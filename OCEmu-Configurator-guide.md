@@ -14,4 +14,4 @@ A new window with a default list of components will appear.
 
 When you're done with configuration, simply press `Launch` button and the OCEmu window will appear.
 
-If you are running OCEmu for the first time or if you've deleted all OpenOS installations in `.machine` folder, you will be asked to choose a filesystem directory, where OpenOS will be installed. It is necessary for the IDE to correctly copy your project into the virtual filesystem.
+If you are running OCEmu for the first time or if you've deleted all OpenOS installations in `.machine` folder, you will be asked to choose a filesystem directory, where OpenOS will be installed. It is required for the IDE to correctly copy your project into the virtual filesystem.
